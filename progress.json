@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-09T16:12:32.924Z",
+  "items": {
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-09T15:59:32.071Z",
+      "last_pushed_at": "2026-12-09T15:59:32.071Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-09T16:07:18.627Z",
+      "last_pushed_at": "2026-12-09T16:07:18.627Z",
+      "language": "python",
+      "lines": 10
+    }
+  }
+}
