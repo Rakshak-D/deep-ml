@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:24:47.487Z",
+  "generated_at": "2026-12-11T18:27:10.005Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -95,9 +95,9 @@
       "url": "https://www.deep-ml.com/problems/83",
       "path": "problems/0083-dot-product-calculator",
       "first_solved_at": "2026-12-11T18:20:45.043Z",
-      "last_pushed_at": "2026-12-11T18:24:46.364Z",
+      "last_pushed_at": "2026-12-11T18:27:08.747Z",
       "language": "python",
-      "lines": 18
+      "lines": 14
     }
   }
 }
