@@ -11,4 +11,8 @@ def calculate_dot_product(vec1, vec2):
         The dot product of the two vectors.
     """
     # Your code here
-    return vec1 @ vec2
+    sum=0
+    for index, value in enumerate(vec1):
+        sum=sum+vec1[index]*vec2[index]
+        
+    return sum
