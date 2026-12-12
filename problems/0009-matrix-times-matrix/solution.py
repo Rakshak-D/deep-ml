@@ -9,7 +9,7 @@ def matrixmul(a:list[list[int|float]],
     for row in a:
         temp=[]
         for column in b_transpose:
-            temp.append(sum([x*y for x,y in zip(row,column)]))
+            temp.append(sum(x*y for x,y in zip(row,column)))
         c.append(temp)
             
     return c
