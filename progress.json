@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:45:07.154Z",
+  "generated_at": "2026-12-13T16:42:09.970Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -161,6 +161,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-12T21:45:05.559Z",
       "last_pushed_at": "2026-12-12T21:45:05.559Z"
+    },
+    "math:8": {
+      "kind": "math",
+      "id": "8",
+      "title": "Vector Norms and Linear Independence",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/8",
+      "path": "math/0008-vector-norms-and-linear-independence",
+      "first_solved_at": "2026-12-13T16:42:09.042Z",
+      "last_pushed_at": "2026-12-13T16:42:09.042Z"
     }
   }
 }
