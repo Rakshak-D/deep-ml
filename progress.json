@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:43:31.540Z",
+  "generated_at": "2026-12-13T16:43:48.874Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -73,7 +73,7 @@
       "url": "https://www.deep-ml.com/math-problems/9",
       "path": "math/0009-matrix-basics",
       "first_solved_at": "2026-12-11T18:14:27.148Z",
-      "last_pushed_at": "2026-12-13T16:43:30.835Z"
+      "last_pushed_at": "2026-12-13T16:43:48.148Z"
     },
     "math:10": {
       "kind": "math",
