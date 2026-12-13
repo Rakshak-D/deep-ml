@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:44:16.097Z",
+  "generated_at": "2026-12-13T16:44:36.099Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -84,7 +84,7 @@
       "url": "https://www.deep-ml.com/math-problems/10",
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-11T18:16:58.459Z",
-      "last_pushed_at": "2026-12-13T16:44:15.213Z"
+      "last_pushed_at": "2026-12-13T16:44:35.381Z"
     },
     "problem:83": {
       "kind": "problem",
