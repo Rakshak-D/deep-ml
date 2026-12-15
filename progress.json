@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:16:31.925Z",
+  "generated_at": "2026-12-15T16:35:14.945Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -194,6 +194,19 @@
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-12-14T18:16:30.571Z",
       "last_pushed_at": "2026-12-14T18:16:30.571Z"
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-15T16:35:13.368Z",
+      "last_pushed_at": "2026-12-15T16:35:13.368Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
