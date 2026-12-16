@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:53:29.733Z",
+  "generated_at": "2026-12-16T16:59:00.393Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -244,6 +244,17 @@
       "last_pushed_at": "2026-12-16T16:53:27.587Z",
       "language": "python",
       "lines": 31
+    },
+    "math:410": {
+      "kind": "math",
+      "id": "410",
+      "title": "Woodbury, Sherman-Morrison and the Matrix Determinant Lemma",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/410",
+      "path": "math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma",
+      "first_solved_at": "2026-12-16T16:58:57.864Z",
+      "last_pushed_at": "2026-12-16T16:58:57.864Z"
     }
   }
 }
