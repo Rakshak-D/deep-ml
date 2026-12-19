@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:43:16.362Z",
+  "generated_at": "2026-12-19T16:45:52.431Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -317,9 +317,9 @@
       "url": "https://www.deep-ml.com/problems/4",
       "path": "problems/0004-calculate-mean-by-row-or-column",
       "first_solved_at": "2026-12-19T16:43:12.541Z",
-      "last_pushed_at": "2026-12-19T16:43:12.541Z",
+      "last_pushed_at": "2026-12-19T16:45:51.302Z",
       "language": "python",
-      "lines": 19
+      "lines": 17
     }
   }
 }

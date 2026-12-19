@@ -8,12 +8,10 @@ def calculate_matrix_mean(matrix, mode: str) -> torch.Tensor:
     """
     a_t = torch.as_tensor(matrix, dtype=torch.float)
     # Your implementation here
-    mean=[]
+    mean=None
     if mode=="column":
-        for i,value in enumerate(matrix[0]):
-            mean.append(a_t[:,i].mean())
+        mean=a_t.mean(dim=0)
     else:
-        for i,value in enumerate(a_t):
-            mean.append(value.mean())        
+        mean=a_t.mean(dim=1)      
 
-    return torch.tensor(mean)
+    return mean
