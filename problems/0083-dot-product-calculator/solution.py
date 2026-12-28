@@ -1,4 +1,3 @@
-# Cell 1
 import torch
 
 def calculate_dot_product(vec1: torch.Tensor, vec2: torch.Tensor) -> torch.Tensor:
@@ -11,4 +10,4 @@ def calculate_dot_product(vec1: torch.Tensor, vec2: torch.Tensor) -> torch.Tenso
         torch.Tensor: The dot product of the two vectors as a scalar tensor.
     """
     # Your code here
-    return torch.dot(vec1,vec2)
+    return vec1 @ vec2
