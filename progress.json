@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:24:08.153Z",
+  "generated_at": "2026-12-31T18:21:56.848Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -396,6 +396,19 @@
       "path": "problems/0880-create-a-float-tensor-from-a-python-list",
       "first_solved_at": "2026-12-30T18:24:06.575Z",
       "last_pushed_at": "2026-12-30T18:24:06.575Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:882": {
+      "kind": "problem",
+      "id": "882",
+      "title": "Add a Bias Vector to a Batch via Broadcasting",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/882",
+      "path": "problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting",
+      "first_solved_at": "2026-12-31T18:21:54.486Z",
+      "last_pushed_at": "2026-12-31T18:21:54.486Z",
       "language": "python",
       "lines": 6
     }
